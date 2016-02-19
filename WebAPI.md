@@ -115,7 +115,7 @@ Send (URL params):
  + ft_time: Filter by create time (specify time), will return `t >= ft_time`
  + ft_name: Filter by username, will return `n == ft_name`
  + ft_views: Filter by views, will return `v <= ft_views`
- + ft_me: Filter by if I viewed or not, determined through the comments table. **Boolean (0/1)**
+ + ft_me: Filter by if I viewed or not, determined through the comments table: **boolean (0/1)**
 
 Recieve:
 
